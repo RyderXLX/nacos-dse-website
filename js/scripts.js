@@ -1,0 +1,1 @@
+console.log("we are learning different styles of writing js files.");

@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:white ;
+    color: #243247;
+    max-width:900px;
+    margin: 0 auto;
+    padding: 50px 10px;
+    line-height: 1.6;
+}p
+
+h1 {
+    color: indigo;
+}
+
+h2 {
+    color: lightslategray ;
+}
+
+p {
+    color: purple;
+}
